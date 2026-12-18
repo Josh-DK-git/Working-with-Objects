@@ -3,7 +3,7 @@ let pete = { name: "Pete", age: 30 };
 let mary = { name: "Mary", age: 28 };
 
 let users = [ john, pete, mary ];
-
+/*
 let names=()=>
 {
     let array=new Array();
@@ -14,5 +14,6 @@ let names=()=>
     }
     return array;
 }/* ... your code */
+let names=users.map(item => item.name);
 console.log(users);
-console.log(names()); // John, Pete, Mary
+console.log(names); // John, Pete, Mary
